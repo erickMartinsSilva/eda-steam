@@ -1,0 +1,7 @@
+ipykernel
+pandas
+plotly
+matplotlib
+numpy
+scipy
+nbformat>=4.2.0
